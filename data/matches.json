@@ -4,7 +4,7 @@
     "nom": "CERCLE JULES FERRY FLEURY"
   },
   "saison": "2026/2027",
-  "lastUpdated": "2026-11-28T16:44:26.483Z",
+  "lastUpdated": "2026-11-28T23:30:05.806Z",
   "categories": [
     {
       "code": "15C",
@@ -3551,8 +3551,38 @@
       "heure": "18:00",
       "domicile": "BOURGES VOLLEY-BALL",
       "exterieur": "CERCLE JULES FERRY FLEURY",
-      "lieu": "LEO LAGRANGE",
-      "score": "PROSPA FLORENCE / PERCEVIC DRAGAN",
+      "lieu": "0",
+      "score": "25:19, 25:16, 25:19 075:054 PROSPA FLORENCE / PERCEVIC DRAGAN",
+      "statut": "joue",
+      "weekStart": "2026-11-23"
+    },
+    {
+      "matchId": "18AA019",
+      "categoryCode": "18A",
+      "categoryLabel": "MOINS DE 18 FEMININES REGION POULE A",
+      "niveau": "REG",
+      "date": "2026-11-28",
+      "dateAffichee": "28/11",
+      "heure": "18:00",
+      "domicile": "BOURGES VOLLEY-BALL",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "0",
+      "score": "25:19, 25:16, 25:19 075:054 PROSPA FLORENCE / PERCEVIC DRAGAN",
+      "statut": "joue",
+      "weekStart": "2026-11-23"
+    },
+    {
+      "matchId": "18AA019",
+      "categoryCode": "18A",
+      "categoryLabel": "MOINS DE 18 FEMININES REGION POULE A",
+      "niveau": "REG",
+      "date": "2026-11-28",
+      "dateAffichee": "28/11",
+      "heure": "18:00",
+      "domicile": "BOURGES VOLLEY-BALL",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "0",
+      "score": "25:19, 25:16, 25:19 075:054 PROSPA FLORENCE / PERCEVIC DRAGAN",
       "statut": "joue",
       "weekStart": "2026-11-23"
     },
@@ -3566,8 +3596,38 @@
       "heure": "20:30",
       "domicile": "C'CHARTRES VOLLEY",
       "exterieur": "CERCLE JULES FERRY FLEURY",
-      "lieu": "ROSSKOPF",
-      "score": "DAUPHIN KILLIAN / CARRON STEPHANE",
+      "lieu": "0",
+      "score": "25:22, 28:26, 25:20 078:068 DAUPHIN KILLIAN / CARRON STEPHANE",
+      "statut": "joue",
+      "weekStart": "2026-11-23"
+    },
+    {
+      "matchId": "R2MA020",
+      "categoryCode": "R2M",
+      "categoryLabel": "REGIONALE 2 MASCULIN SENIOR",
+      "niveau": "REG",
+      "date": "2026-11-28",
+      "dateAffichee": "28/11",
+      "heure": "20:30",
+      "domicile": "C'CHARTRES VOLLEY",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "0",
+      "score": "25:22, 28:26, 25:20 078:068 DAUPHIN KILLIAN / CARRON STEPHANE",
+      "statut": "joue",
+      "weekStart": "2026-11-23"
+    },
+    {
+      "matchId": "R2MA020",
+      "categoryCode": "R2M",
+      "categoryLabel": "REGIONALE 2 MASCULIN SENIOR",
+      "niveau": "REG",
+      "date": "2026-11-28",
+      "dateAffichee": "28/11",
+      "heure": "20:30",
+      "domicile": "C'CHARTRES VOLLEY",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "0",
+      "score": "25:22, 28:26, 25:20 078:068 DAUPHIN KILLIAN / CARRON STEPHANE",
       "statut": "joue",
       "weekStart": "2026-11-23"
     },
@@ -4785,7 +4845,7 @@
     {
       "weekStart": "2026-11-23",
       "dateJour": 1794956400,
-      "matchCount": 5,
+      "matchCount": 9,
       "status": "ok"
     },
     {
