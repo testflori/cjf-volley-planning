@@ -4,7 +4,7 @@
     "nom": "CERCLE JULES FERRY FLEURY"
   },
   "saison": "2026/2027",
-  "lastUpdated": "2026-12-01T10:31:27.973Z",
+  "lastUpdated": "2026-12-02T10:31:26.926Z",
   "categories": [
     {
       "code": "15C",
@@ -57,6 +57,14 @@
     {
       "code": "CLD",
       "label": "Competlib' débutant -Poule A"
+    },
+    {
+      "code": "CLF",
+      "label": "Coupe du Loiret Féminine -Principale"
+    },
+    {
+      "code": "CLM",
+      "label": "Coupe du Loiret Masculine -Principale"
     },
     {
       "code": "CMU",
@@ -3947,6 +3955,66 @@
       "weekStart": "2026-12-07"
     },
     {
+      "matchId": "CLM014",
+      "categoryCode": "CLM",
+      "categoryLabel": "Coupe du Loiret Masculine -Principale",
+      "niveau": "DEP",
+      "date": "2026-12-14",
+      "dateAffichee": "14/12",
+      "heure": "21:00",
+      "domicile": "CJF 1",
+      "exterieur": "ACVB 2",
+      "lieu": "GYMNASE GUY MOQUET",
+      "score": "RENAUT GUILLAUME /",
+      "statut": "joue",
+      "weekStart": "2026-12-07"
+    },
+    {
+      "matchId": "CLM014",
+      "categoryCode": "CLM",
+      "categoryLabel": "Coupe du Loiret Masculine -Principale",
+      "niveau": "DEP",
+      "date": "2026-12-14",
+      "dateAffichee": "14/12",
+      "heure": "21:00",
+      "domicile": "CJF 1",
+      "exterieur": "ACVB 2",
+      "lieu": "GYMNASE GUY MOQUET",
+      "score": "RENAUT GUILLAUME /",
+      "statut": "joue",
+      "weekStart": "2026-12-14"
+    },
+    {
+      "matchId": "CLM012",
+      "categoryCode": "CLM",
+      "categoryLabel": "Coupe du Loiret Masculine -Principale",
+      "niveau": "DEP",
+      "date": "2026-12-15",
+      "dateAffichee": "15/12",
+      "heure": "21:00",
+      "domicile": "CJF 3",
+      "exterieur": "Sully Volley",
+      "lieu": "GYMNASE GUY MOQUET",
+      "score": "ATEBA AWONO-CHARLES /",
+      "statut": "joue",
+      "weekStart": "2026-12-14"
+    },
+    {
+      "matchId": "CLM006",
+      "categoryCode": "CLM",
+      "categoryLabel": "Coupe du Loiret Masculine -Principale",
+      "niveau": "DEP",
+      "date": "2026-12-16",
+      "dateAffichee": "16/12",
+      "heure": "21:00",
+      "domicile": "CJF 2",
+      "exterieur": "USO 4",
+      "lieu": "GYMNASE GUY MOQUET",
+      "score": "BEZY MARY-EMMANUEL /",
+      "statut": "joue",
+      "weekStart": "2026-12-14"
+    },
+    {
       "matchId": "RFSA042",
       "categoryCode": "RFS",
       "categoryLabel": "REGIONALE FEMININE SENIOR",
@@ -4365,6 +4433,36 @@
       "score": "VIÉ ARNAUD / BEZY MARY-EMMANUEL",
       "statut": "joue",
       "weekStart": "2027-02-08"
+    },
+    {
+      "matchId": "CLF002",
+      "categoryCode": "CLF",
+      "categoryLabel": "Coupe du Loiret Féminine -Principale",
+      "niveau": "DEP",
+      "date": "2027-02-15",
+      "dateAffichee": "15/02",
+      "heure": "21:00",
+      "domicile": "CJF",
+      "exterieur": "USO 1",
+      "lieu": "GYMNASE GUY MOQUET",
+      "score": null,
+      "statut": "a_venir",
+      "weekStart": "2027-02-08"
+    },
+    {
+      "matchId": "CLF002",
+      "categoryCode": "CLF",
+      "categoryLabel": "Coupe du Loiret Féminine -Principale",
+      "niveau": "DEP",
+      "date": "2027-02-15",
+      "dateAffichee": "15/02",
+      "heure": "21:00",
+      "domicile": "CJF",
+      "exterieur": "USO 1",
+      "lieu": "GYMNASE GUY MOQUET",
+      "score": null,
+      "statut": "a_venir",
+      "weekStart": "2027-02-15"
     },
     {
       "matchId": "R1MR039",
@@ -4857,13 +4955,13 @@
     {
       "weekStart": "2026-12-07",
       "dateJour": 1796166000,
-      "matchCount": 9,
+      "matchCount": 10,
       "status": "ok"
     },
     {
       "weekStart": "2026-12-14",
       "dateJour": 1796770800,
-      "matchCount": 2,
+      "matchCount": 5,
       "status": "ok"
     },
     {
@@ -4911,13 +5009,13 @@
     {
       "weekStart": "2027-02-08",
       "dateJour": 1801609200,
-      "matchCount": 5,
+      "matchCount": 6,
       "status": "ok"
     },
     {
       "weekStart": "2027-02-15",
       "dateJour": 1802214000,
-      "matchCount": 3,
+      "matchCount": 4,
       "status": "ok"
     },
     {
