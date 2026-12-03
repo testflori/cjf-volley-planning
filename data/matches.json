@@ -4,7 +4,7 @@
     "nom": "CERCLE JULES FERRY FLEURY"
   },
   "saison": "2026/2027",
-  "lastUpdated": "2026-12-02T10:31:26.926Z",
+  "lastUpdated": "2026-12-03T14:50:01.853Z",
   "categories": [
     {
       "code": "15C",
@@ -3514,9 +3514,39 @@
       "heure": "14:30",
       "domicile": "AS.CASTELNEUVIENNE V.B. 2",
       "exterieur": "CERCLE JULES FERRY FLEURY",
-      "lieu": "GYMNASE DU LIEVRE D'OR",
-      "score": null,
-      "statut": "a_venir",
+      "lieu": "2",
+      "score": "7:25, 9:25 016:050",
+      "statut": "joue",
+      "weekStart": "2026-11-23"
+    },
+    {
+      "matchId": "15F001",
+      "categoryCode": "15F",
+      "categoryLabel": "M15F - Journée 2 - Poule C",
+      "niveau": "DEP",
+      "date": "2026-11-28",
+      "dateAffichee": "28/11",
+      "heure": "14:30",
+      "domicile": "AS.CASTELNEUVIENNE V.B. 2",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "2",
+      "score": "7:25, 9:25 016:050",
+      "statut": "joue",
+      "weekStart": "2026-11-23"
+    },
+    {
+      "matchId": "15F001",
+      "categoryCode": "15F",
+      "categoryLabel": "M15F - Journée 2 - Poule C",
+      "niveau": "DEP",
+      "date": "2026-11-28",
+      "dateAffichee": "28/11",
+      "heure": "14:30",
+      "domicile": "AS.CASTELNEUVIENNE V.B. 2",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "2",
+      "score": "7:25, 9:25 016:050",
+      "statut": "joue",
       "weekStart": "2026-11-23"
     },
     {
@@ -3529,9 +3559,39 @@
       "heure": "15:30",
       "domicile": "CERCLE JULES FERRY FLEURY",
       "exterieur": "U.S.M. ST-DENIS EN VAL",
-      "lieu": "GYMNASE DU LIEVRE D'OR",
-      "score": null,
-      "statut": "a_venir",
+      "lieu": "0",
+      "score": "25:7, 25:9 050:016",
+      "statut": "joue",
+      "weekStart": "2026-11-23"
+    },
+    {
+      "matchId": "15F002",
+      "categoryCode": "15F",
+      "categoryLabel": "M15F - Journée 2 - Poule C",
+      "niveau": "DEP",
+      "date": "2026-11-28",
+      "dateAffichee": "28/11",
+      "heure": "15:30",
+      "domicile": "CERCLE JULES FERRY FLEURY",
+      "exterieur": "U.S.M. ST-DENIS EN VAL",
+      "lieu": "0",
+      "score": "25:7, 25:9 050:016",
+      "statut": "joue",
+      "weekStart": "2026-11-23"
+    },
+    {
+      "matchId": "15F002",
+      "categoryCode": "15F",
+      "categoryLabel": "M15F - Journée 2 - Poule C",
+      "niveau": "DEP",
+      "date": "2026-11-28",
+      "dateAffichee": "28/11",
+      "heure": "15:30",
+      "domicile": "CERCLE JULES FERRY FLEURY",
+      "exterieur": "U.S.M. ST-DENIS EN VAL",
+      "lieu": "0",
+      "score": "25:7, 25:9 050:016",
+      "statut": "joue",
       "weekStart": "2026-11-23"
     },
     {
@@ -3649,9 +3709,39 @@
       "heure": "20:45",
       "domicile": "USM Montargis 2",
       "exterieur": "CJF Fleury",
-      "lieu": "Château Blanc (Villemandeur)",
-      "score": null,
-      "statut": "a_venir",
+      "lieu": "1",
+      "score": "25:16, 25:15, 14:25, 25:14 089:070",
+      "statut": "joue",
+      "weekStart": "2026-11-30"
+    },
+    {
+      "matchId": "CLD008",
+      "categoryCode": "CLD",
+      "categoryLabel": "Competlib' débutant -Poule A",
+      "niveau": "DEP",
+      "date": "2026-12-02",
+      "dateAffichee": "02/12",
+      "heure": "20:45",
+      "domicile": "USM Montargis 2",
+      "exterieur": "CJF Fleury",
+      "lieu": "1",
+      "score": "25:16, 25:15, 14:25, 25:14 089:070",
+      "statut": "joue",
+      "weekStart": "2026-11-30"
+    },
+    {
+      "matchId": "CLD008",
+      "categoryCode": "CLD",
+      "categoryLabel": "Competlib' débutant -Poule A",
+      "niveau": "DEP",
+      "date": "2026-12-02",
+      "dateAffichee": "02/12",
+      "heure": "20:45",
+      "domicile": "USM Montargis 2",
+      "exterieur": "CJF Fleury",
+      "lieu": "1",
+      "score": "25:16, 25:15, 14:25, 25:14 089:070",
+      "statut": "joue",
       "weekStart": "2026-11-30"
     },
     {
@@ -4943,13 +5033,13 @@
     {
       "weekStart": "2026-11-23",
       "dateJour": 1794956400,
-      "matchCount": 9,
+      "matchCount": 13,
       "status": "ok"
     },
     {
       "weekStart": "2026-11-30",
       "dateJour": 1795561200,
-      "matchCount": 12,
+      "matchCount": 14,
       "status": "ok"
     },
     {
