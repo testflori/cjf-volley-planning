@@ -4,7 +4,7 @@
     "nom": "CERCLE JULES FERRY FLEURY"
   },
   "saison": "2026/2027",
-  "lastUpdated": "2026-12-05T13:07:56.363Z",
+  "lastUpdated": "2026-12-05T21:49:18.400Z",
   "categories": [
     {
       "code": "15C",
@@ -3758,8 +3758,38 @@
       "heure": "14:00",
       "domicile": "ETUDIANT CLUB ORLEANAIS",
       "exterieur": "CERCLE JULES FERRY FLEURY",
-      "lieu": "GYMNASE DE L'ARGONAUTE",
-      "score": "NICOLLE JIMMY /",
+      "lieu": "0",
+      "score": "25:20, 25:16, 25:15 075:051 NICOLLE JIMMY /",
+      "statut": "joue",
+      "weekStart": "2026-11-30"
+    },
+    {
+      "matchId": "RFSA009",
+      "categoryCode": "RFS",
+      "categoryLabel": "REGIONALE FEMININE SENIOR",
+      "niveau": "REG",
+      "date": "2026-12-05",
+      "dateAffichee": "05/12",
+      "heure": "14:00",
+      "domicile": "ETUDIANT CLUB ORLEANAIS",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "0",
+      "score": "25:20, 25:16, 25:15 075:051 NICOLLE JIMMY /",
+      "statut": "joue",
+      "weekStart": "2026-11-30"
+    },
+    {
+      "matchId": "RFSA009",
+      "categoryCode": "RFS",
+      "categoryLabel": "REGIONALE FEMININE SENIOR",
+      "niveau": "REG",
+      "date": "2026-12-05",
+      "dateAffichee": "05/12",
+      "heure": "14:00",
+      "domicile": "ETUDIANT CLUB ORLEANAIS",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "0",
+      "score": "25:20, 25:16, 25:15 075:051 NICOLLE JIMMY /",
       "statut": "joue",
       "weekStart": "2026-11-30"
     },
@@ -3848,8 +3878,38 @@
       "heure": "18:00",
       "domicile": "CERCLE JULES FERRY FLEURY",
       "exterieur": "UNION SP VENDOMOISE",
-      "lieu": "GYMNASE GUY MOCQUET",
-      "score": "GASSOT AXELLE /",
+      "lieu": "2",
+      "score": "25:20, 20:25, 25:19, 20:25, 15:11 105:100 GASSOT AXELLE /",
+      "statut": "joue",
+      "weekStart": "2026-11-30"
+    },
+    {
+      "matchId": "18AA023",
+      "categoryCode": "18A",
+      "categoryLabel": "MOINS DE 18 FEMININES REGION POULE A",
+      "niveau": "REG",
+      "date": "2026-12-05",
+      "dateAffichee": "05/12",
+      "heure": "18:00",
+      "domicile": "CERCLE JULES FERRY FLEURY",
+      "exterieur": "UNION SP VENDOMOISE",
+      "lieu": "2",
+      "score": "25:20, 20:25, 25:19, 20:25, 15:11 105:100 GASSOT AXELLE /",
+      "statut": "joue",
+      "weekStart": "2026-11-30"
+    },
+    {
+      "matchId": "18AA023",
+      "categoryCode": "18A",
+      "categoryLabel": "MOINS DE 18 FEMININES REGION POULE A",
+      "niveau": "REG",
+      "date": "2026-12-05",
+      "dateAffichee": "05/12",
+      "heure": "18:00",
+      "domicile": "CERCLE JULES FERRY FLEURY",
+      "exterieur": "UNION SP VENDOMOISE",
+      "lieu": "2",
+      "score": "25:20, 20:25, 25:19, 20:25, 15:11 105:100 GASSOT AXELLE /",
       "statut": "joue",
       "weekStart": "2026-11-30"
     },
@@ -5073,7 +5133,7 @@
     {
       "weekStart": "2026-11-30",
       "dateJour": 1795561200,
-      "matchCount": 14,
+      "matchCount": 18,
       "status": "ok"
     },
     {
