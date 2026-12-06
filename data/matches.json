@@ -4,7 +4,7 @@
     "nom": "CERCLE JULES FERRY FLEURY"
   },
   "saison": "2026/2027",
-  "lastUpdated": "2026-12-06T13:05:40.258Z",
+  "lastUpdated": "2026-12-06T21:41:49.500Z",
   "categories": [
     {
       "code": "15C",
@@ -3953,8 +3953,38 @@
       "heure": "14:00",
       "domicile": "CJF Fleury",
       "exterieur": "USM Montargis",
-      "lieu": "Guy Moquet",
-      "score": "COURTILLE EVA / HURST THIERRY",
+      "lieu": "3",
+      "score": "19:25, 25:13, 21:25, 17:25 082:088 COURTILLE EVA / HURST THIERRY",
+      "statut": "joue",
+      "weekStart": "2026-11-30"
+    },
+    {
+      "matchId": "ACCA007",
+      "categoryCode": "ACC",
+      "categoryLabel": "Seniors Masculins Départementaux -Access'",
+      "niveau": "DEP",
+      "date": "2026-12-06",
+      "dateAffichee": "06/12",
+      "heure": "14:00",
+      "domicile": "CJF Fleury",
+      "exterieur": "USM Montargis",
+      "lieu": "3",
+      "score": "19:25, 25:13, 21:25, 17:25 082:088 COURTILLE EVA / HURST THIERRY",
+      "statut": "joue",
+      "weekStart": "2026-11-30"
+    },
+    {
+      "matchId": "ACCA007",
+      "categoryCode": "ACC",
+      "categoryLabel": "Seniors Masculins Départementaux -Access'",
+      "niveau": "DEP",
+      "date": "2026-12-06",
+      "dateAffichee": "06/12",
+      "heure": "14:00",
+      "domicile": "CJF Fleury",
+      "exterieur": "USM Montargis",
+      "lieu": "3",
+      "score": "19:25, 25:13, 21:25, 17:25 082:088 COURTILLE EVA / HURST THIERRY",
       "statut": "joue",
       "weekStart": "2026-11-30"
     },
@@ -3968,8 +3998,38 @@
       "heure": "15:00",
       "domicile": "ENTENTE V.B.C. RILLIEUX",
       "exterieur": "CERCLE JULES FERRY FLEURY",
-      "lieu": "GYMNASE MARIA CASARES",
-      "score": "MINNE RAPHAELLE / MOUZAIA ABDELMADJID",
+      "lieu": "3",
+      "score": "25:23, 20:25, 18:25, 19:25 082:098 MINNE RAPHAELLE / MOUZAIA ABDELMADJID",
+      "statut": "joue",
+      "weekStart": "2026-11-30"
+    },
+    {
+      "matchId": "3MC050",
+      "categoryCode": "3MC",
+      "categoryLabel": "NATIONALE 3 MASCULINE POULE C",
+      "niveau": "NAT",
+      "date": "2026-12-06",
+      "dateAffichee": "06/12",
+      "heure": "15:00",
+      "domicile": "ENTENTE V.B.C. RILLIEUX",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "3",
+      "score": "25:23, 20:25, 18:25, 19:25 082:098 MINNE RAPHAELLE / MOUZAIA ABDELMADJID",
+      "statut": "joue",
+      "weekStart": "2026-11-30"
+    },
+    {
+      "matchId": "3MC050",
+      "categoryCode": "3MC",
+      "categoryLabel": "NATIONALE 3 MASCULINE POULE C",
+      "niveau": "NAT",
+      "date": "2026-12-06",
+      "dateAffichee": "06/12",
+      "heure": "15:00",
+      "domicile": "ENTENTE V.B.C. RILLIEUX",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "3",
+      "score": "25:23, 20:25, 18:25, 19:25 082:098 MINNE RAPHAELLE / MOUZAIA ABDELMADJID",
       "statut": "joue",
       "weekStart": "2026-11-30"
     },
@@ -5133,7 +5193,7 @@
     {
       "weekStart": "2026-11-30",
       "dateJour": 1795561200,
-      "matchCount": 18,
+      "matchCount": 22,
       "status": "ok"
     },
     {
