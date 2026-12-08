@@ -4,7 +4,7 @@
     "nom": "CERCLE JULES FERRY FLEURY"
   },
   "saison": "2026/2027",
-  "lastUpdated": "2026-12-07T14:55:42.036Z",
+  "lastUpdated": "2026-12-08T04:54:00.003Z",
   "categories": [
     {
       "code": "15C",
@@ -3832,7 +3832,7 @@
       "dateAffichee": "05/12",
       "heure": "14:00",
       "domicile": "CERCLE JULES FERRY FLEURY 3",
-      "exterieur": "AS.CASTELNEUVIENNE V.B. 3",
+      "exterieur": "AS.CASTELNEUVIENNE V.B. 2",
       "lieu": "SALLE GUY MOQUET",
       "score": null,
       "statut": "a_venir",
