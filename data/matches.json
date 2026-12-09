@@ -4,7 +4,7 @@
     "nom": "CERCLE JULES FERRY FLEURY"
   },
   "saison": "2026/2027",
-  "lastUpdated": "2026-12-08T17:57:12.478Z",
+  "lastUpdated": "2026-12-09T03:34:03.379Z",
   "categories": [
     {
       "code": "15C",
@@ -4261,9 +4261,39 @@
       "heure": "21:00",
       "domicile": "CJF Fleury",
       "exterieur": "ACVB 2",
-      "lieu": "Guy Moquet",
-      "score": null,
-      "statut": "a_venir",
+      "lieu": "1",
+      "score": "15:25, 25:17, 25:19, 25:21 090:082",
+      "statut": "joue",
+      "weekStart": "2026-12-07"
+    },
+    {
+      "matchId": "CLD012",
+      "categoryCode": "CLD",
+      "categoryLabel": "Competlib' débutant -Poule A",
+      "niveau": "DEP",
+      "date": "2026-12-08",
+      "dateAffichee": "08/12",
+      "heure": "21:00",
+      "domicile": "CJF Fleury",
+      "exterieur": "ACVB 2",
+      "lieu": "1",
+      "score": "15:25, 25:17, 25:19, 25:21 090:082",
+      "statut": "joue",
+      "weekStart": "2026-12-07"
+    },
+    {
+      "matchId": "CLD012",
+      "categoryCode": "CLD",
+      "categoryLabel": "Competlib' débutant -Poule A",
+      "niveau": "DEP",
+      "date": "2026-12-08",
+      "dateAffichee": "08/12",
+      "heure": "21:00",
+      "domicile": "CJF Fleury",
+      "exterieur": "ACVB 2",
+      "lieu": "1",
+      "score": "15:25, 25:17, 25:19, 25:21 090:082",
+      "statut": "joue",
       "weekStart": "2026-12-07"
     },
     {
@@ -5462,7 +5492,7 @@
     {
       "weekStart": "2026-12-07",
       "dateJour": 1796166000,
-      "matchCount": 12,
+      "matchCount": 14,
       "status": "ok"
     },
     {
