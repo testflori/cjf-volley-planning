@@ -4,7 +4,7 @@
     "nom": "CERCLE JULES FERRY FLEURY"
   },
   "saison": "2026/2027",
-  "lastUpdated": "2026-12-13T01:54:54.053Z",
+  "lastUpdated": "2026-12-13T15:46:10.616Z",
   "categories": [
     {
       "code": "15C",
@@ -3616,9 +3616,39 @@
       "heure": "17:30",
       "domicile": "ACVB 2",
       "exterieur": "CJF Fleury",
-      "lieu": "GYMNASE DU LIEVRE D'OR",
-      "score": null,
-      "statut": "a_venir",
+      "lieu": "0",
+      "score": "25:20, 25:16, 25:10 075:046",
+      "statut": "joue",
+      "weekStart": "2026-11-23"
+    },
+    {
+      "matchId": "21A008",
+      "categoryCode": "21A",
+      "categoryLabel": "M21 Départementale Féminines -Poule A",
+      "niveau": "DEP",
+      "date": "2026-11-28",
+      "dateAffichee": "28/11",
+      "heure": "17:30",
+      "domicile": "ACVB 2",
+      "exterieur": "CJF Fleury",
+      "lieu": "0",
+      "score": "25:20, 25:16, 25:10 075:046",
+      "statut": "joue",
+      "weekStart": "2026-11-23"
+    },
+    {
+      "matchId": "21A008",
+      "categoryCode": "21A",
+      "categoryLabel": "M21 Départementale Féminines -Poule A",
+      "niveau": "DEP",
+      "date": "2026-11-28",
+      "dateAffichee": "28/11",
+      "heure": "17:30",
+      "domicile": "ACVB 2",
+      "exterieur": "CJF Fleury",
+      "lieu": "0",
+      "score": "25:20, 25:16, 25:10 075:046",
+      "statut": "joue",
       "weekStart": "2026-11-23"
     },
     {
@@ -4591,9 +4621,39 @@
       "heure": null,
       "domicile": "ENTENTE SPORTIVE VITRY",
       "exterieur": "CERCLE JULES FERRY FLEURY",
-      "lieu": "GYMNASE DES NEUVERIES",
-      "score": null,
-      "statut": "a_venir",
+      "lieu": "2",
+      "score": "17:25, 24:26 041:051 NOUIR ZAKARIA /",
+      "statut": "joue",
+      "weekStart": "2026-12-07"
+    },
+    {
+      "matchId": "RML008",
+      "categoryCode": "RML",
+      "categoryLabel": "CHALLENGE DE FRANCE M18 MASCULIN POULE L",
+      "niveau": "JEU",
+      "date": "2026-12-13",
+      "dateAffichee": "13/12",
+      "heure": null,
+      "domicile": "ENTENTE SPORTIVE VITRY",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "2",
+      "score": "17:25, 24:26 041:051 NOUIR ZAKARIA /",
+      "statut": "joue",
+      "weekStart": "2026-12-07"
+    },
+    {
+      "matchId": "RML008",
+      "categoryCode": "RML",
+      "categoryLabel": "CHALLENGE DE FRANCE M18 MASCULIN POULE L",
+      "niveau": "JEU",
+      "date": "2026-12-13",
+      "dateAffichee": "13/12",
+      "heure": null,
+      "domicile": "ENTENTE SPORTIVE VITRY",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "2",
+      "score": "17:25, 24:26 041:051 NOUIR ZAKARIA /",
+      "statut": "joue",
       "weekStart": "2026-12-07"
     },
     {
@@ -4606,9 +4666,39 @@
       "heure": null,
       "domicile": "CLUB CHEVRY 2",
       "exterieur": "CERCLE JULES FERRY FLEURY",
-      "lieu": "GYMNASE DES NEUVERIES",
-      "score": null,
-      "statut": "a_venir",
+      "lieu": "0",
+      "score": "26:24, 25:19 051:043 NOUIR ZAKARIA /",
+      "statut": "joue",
+      "weekStart": "2026-12-07"
+    },
+    {
+      "matchId": "RML009",
+      "categoryCode": "RML",
+      "categoryLabel": "CHALLENGE DE FRANCE M18 MASCULIN POULE L",
+      "niveau": "JEU",
+      "date": "2026-12-13",
+      "dateAffichee": "13/12",
+      "heure": null,
+      "domicile": "CLUB CHEVRY 2",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "0",
+      "score": "26:24, 25:19 051:043 NOUIR ZAKARIA /",
+      "statut": "joue",
+      "weekStart": "2026-12-07"
+    },
+    {
+      "matchId": "RML009",
+      "categoryCode": "RML",
+      "categoryLabel": "CHALLENGE DE FRANCE M18 MASCULIN POULE L",
+      "niveau": "JEU",
+      "date": "2026-12-13",
+      "dateAffichee": "13/12",
+      "heure": null,
+      "domicile": "CLUB CHEVRY 2",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "0",
+      "score": "26:24, 25:19 051:043 NOUIR ZAKARIA /",
+      "statut": "joue",
       "weekStart": "2026-12-07"
     },
     {
@@ -4621,9 +4711,39 @@
       "heure": "10:00",
       "domicile": "CJF Fleury",
       "exterieur": "ECO 1",
-      "lieu": "SALLE GUY MOQUET",
-      "score": null,
-      "statut": "a_venir",
+      "lieu": "3",
+      "score": "11:25, 10:25, 10:25 031:075",
+      "statut": "joue",
+      "weekStart": "2026-12-07"
+    },
+    {
+      "matchId": "21A012",
+      "categoryCode": "21A",
+      "categoryLabel": "M21 Départementale Féminines -Poule A",
+      "niveau": "DEP",
+      "date": "2026-12-13",
+      "dateAffichee": "13/12",
+      "heure": "10:00",
+      "domicile": "CJF Fleury",
+      "exterieur": "ECO 1",
+      "lieu": "3",
+      "score": "11:25, 10:25, 10:25 031:075",
+      "statut": "joue",
+      "weekStart": "2026-12-07"
+    },
+    {
+      "matchId": "21A012",
+      "categoryCode": "21A",
+      "categoryLabel": "M21 Départementale Féminines -Poule A",
+      "niveau": "DEP",
+      "date": "2026-12-13",
+      "dateAffichee": "13/12",
+      "heure": "10:00",
+      "domicile": "CJF Fleury",
+      "exterieur": "ECO 1",
+      "lieu": "3",
+      "score": "11:25, 10:25, 10:25 031:075",
+      "statut": "joue",
       "weekStart": "2026-12-07"
     },
     {
@@ -5675,7 +5795,7 @@
     {
       "weekStart": "2026-11-23",
       "dateJour": 1794956400,
-      "matchCount": 13,
+      "matchCount": 15,
       "status": "ok"
     },
     {
@@ -5687,7 +5807,7 @@
     {
       "weekStart": "2026-12-07",
       "dateJour": 1796166000,
-      "matchCount": 22,
+      "matchCount": 28,
       "status": "ok"
     },
     {
