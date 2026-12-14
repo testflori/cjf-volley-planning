@@ -4,7 +4,7 @@
     "nom": "CERCLE JULES FERRY FLEURY"
   },
   "saison": "2026/2027",
-  "lastUpdated": "2026-12-13T15:46:10.616Z",
+  "lastUpdated": "2026-12-14T06:14:09.702Z",
   "categories": [
     {
       "code": "15C",
@@ -4756,8 +4756,38 @@
       "heure": "16:00",
       "domicile": "CERCLE JULES FERRY FLEURY",
       "exterieur": "U.S.ORLEANS VOLLEY-BALL",
-      "lieu": "GYMNASE GUY MOCQUET",
-      "score": "LOUVEAU HUGUES / FOTSO TETCHOU JUSTIN",
+      "lieu": "2",
+      "score": "25:19, 25:20, 21:25, 27:29, 17:15 115:108 LOUVEAU HUGUES / FOTSO TETCHOU JUSTIN",
+      "statut": "joue",
+      "weekStart": "2026-12-07"
+    },
+    {
+      "matchId": "3MC047",
+      "categoryCode": "3MC",
+      "categoryLabel": "NATIONALE 3 MASCULINE POULE C",
+      "niveau": "NAT",
+      "date": "2026-12-13",
+      "dateAffichee": "13/12",
+      "heure": "16:00",
+      "domicile": "CERCLE JULES FERRY FLEURY",
+      "exterieur": "U.S.ORLEANS VOLLEY-BALL",
+      "lieu": "2",
+      "score": "25:19, 25:20, 21:25, 27:29, 17:15 115:108 LOUVEAU HUGUES / FOTSO TETCHOU JUSTIN",
+      "statut": "joue",
+      "weekStart": "2026-12-07"
+    },
+    {
+      "matchId": "3MC047",
+      "categoryCode": "3MC",
+      "categoryLabel": "NATIONALE 3 MASCULINE POULE C",
+      "niveau": "NAT",
+      "date": "2026-12-13",
+      "dateAffichee": "13/12",
+      "heure": "16:00",
+      "domicile": "CERCLE JULES FERRY FLEURY",
+      "exterieur": "U.S.ORLEANS VOLLEY-BALL",
+      "lieu": "2",
+      "score": "25:19, 25:20, 21:25, 27:29, 17:15 115:108 LOUVEAU HUGUES / FOTSO TETCHOU JUSTIN",
       "statut": "joue",
       "weekStart": "2026-12-07"
     },
@@ -5807,7 +5837,7 @@
     {
       "weekStart": "2026-12-07",
       "dateJour": 1796166000,
-      "matchCount": 28,
+      "matchCount": 30,
       "status": "ok"
     },
     {
