@@ -4,7 +4,7 @@
     "nom": "CERCLE JULES FERRY FLEURY"
   },
   "saison": "2026/2027",
-  "lastUpdated": "2026-12-15T04:46:01.790Z",
+  "lastUpdated": "2026-12-16T02:06:15.625Z",
   "categories": [
     {
       "code": "15C",
@@ -17,6 +17,10 @@
     {
       "code": "15H",
       "label": "M15F - Journée 3 - Poule B"
+    },
+    {
+      "code": "15K",
+      "label": "M15F - Journée 4 - Poule B"
     },
     {
       "code": "18A",
@@ -2672,7 +2676,7 @@
       "domicile": "PORTES DE L'ESSONNE VOLLEY-BALL",
       "exterieur": "CERCLE JULES FERRY FLEURY",
       "lieu": "0",
-      "score": "25:23, 25:19, 25:20 075:062 ESCUDIE MICHAEL / ZIANE NOUR-EDDINE",
+      "score": "25:23, 25:19, 25:20 075:062 ILE-DE-FRANCE / ILE-DE-FRANCE",
       "statut": "joue",
       "weekStart": "2026-11-09"
     },
@@ -2687,7 +2691,7 @@
       "domicile": "PORTES DE L'ESSONNE VOLLEY-BALL",
       "exterieur": "CERCLE JULES FERRY FLEURY",
       "lieu": "0",
-      "score": "25:23, 25:19, 25:20 075:062 ESCUDIE MICHAEL / ZIANE NOUR-EDDINE",
+      "score": "25:23, 25:19, 25:20 075:062 ILE-DE-FRANCE / ILE-DE-FRANCE",
       "statut": "joue",
       "weekStart": "2026-11-09"
     },
@@ -2702,7 +2706,7 @@
       "domicile": "PORTES DE L'ESSONNE VOLLEY-BALL",
       "exterieur": "CERCLE JULES FERRY FLEURY",
       "lieu": "0",
-      "score": "25:23, 25:19, 25:20 075:062 ESCUDIE MICHAEL / ZIANE NOUR-EDDINE",
+      "score": "25:23, 25:19, 25:20 075:062 ILE-DE-FRANCE / ILE-DE-FRANCE",
       "statut": "joue",
       "weekStart": "2026-11-09"
     },
@@ -4951,8 +4955,38 @@
       "heure": "21:00",
       "domicile": "CJF 3",
       "exterieur": "Sully Volley",
-      "lieu": "GYMNASE GUY MOQUET",
-      "score": "JOLY NATHAN /",
+      "lieu": "0",
+      "score": "25:14, 25:22, 25:13 075:049 JOLY NATHAN /",
+      "statut": "joue",
+      "weekStart": "2026-12-14"
+    },
+    {
+      "matchId": "CLM012",
+      "categoryCode": "CLM",
+      "categoryLabel": "Coupe du Loiret Masculine -Principale",
+      "niveau": "DEP",
+      "date": "2026-12-15",
+      "dateAffichee": "15/12",
+      "heure": "21:00",
+      "domicile": "CJF 3",
+      "exterieur": "Sully Volley",
+      "lieu": "0",
+      "score": "25:14, 25:22, 25:13 075:049 JOLY NATHAN /",
+      "statut": "joue",
+      "weekStart": "2026-12-14"
+    },
+    {
+      "matchId": "CLM012",
+      "categoryCode": "CLM",
+      "categoryLabel": "Coupe du Loiret Masculine -Principale",
+      "niveau": "DEP",
+      "date": "2026-12-15",
+      "dateAffichee": "15/12",
+      "heure": "21:00",
+      "domicile": "CJF 3",
+      "exterieur": "Sully Volley",
+      "lieu": "0",
+      "score": "25:14, 25:22, 25:13 075:049 JOLY NATHAN /",
       "statut": "joue",
       "weekStart": "2026-12-14"
     },
@@ -5180,6 +5214,36 @@
       "score": "CAPY NICOLAS / LANGELUS CHRISTINE",
       "statut": "joue",
       "weekStart": "2027-01-11"
+    },
+    {
+      "matchId": "15K001",
+      "categoryCode": "15K",
+      "categoryLabel": "M15F - Journée 4 - Poule B",
+      "niveau": "DEP",
+      "date": "2027-01-23",
+      "dateAffichee": "23/01",
+      "heure": "14:00",
+      "domicile": "U.S.ORLEANS VOLLEY-BALL",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "GYMNASE LEO LAGRANGE",
+      "score": null,
+      "statut": "a_venir",
+      "weekStart": "2027-01-18"
+    },
+    {
+      "matchId": "15K003",
+      "categoryCode": "15K",
+      "categoryLabel": "M15F - Journée 4 - Poule B",
+      "niveau": "DEP",
+      "date": "2027-01-23",
+      "dateAffichee": "23/01",
+      "heure": "16:00",
+      "domicile": "CERCLE JULES FERRY FLEURY",
+      "exterieur": "AS.CASTELNEUVIENNE V.B. 1",
+      "lieu": "GYMNASE LEO LAGRANGE",
+      "score": null,
+      "statut": "a_venir",
+      "weekStart": "2027-01-18"
     },
     {
       "matchId": "18GR022",
@@ -5963,7 +6027,7 @@
     {
       "weekStart": "2026-12-14",
       "dateJour": 1796770800,
-      "matchCount": 7,
+      "matchCount": 9,
       "status": "ok"
     },
     {
@@ -5993,7 +6057,7 @@
     {
       "weekStart": "2027-01-18",
       "dateJour": 1799794800,
-      "matchCount": 4,
+      "matchCount": 6,
       "status": "ok"
     },
     {
