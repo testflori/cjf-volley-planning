@@ -4,7 +4,7 @@
     "nom": "CERCLE JULES FERRY FLEURY"
   },
   "saison": "2026/2027",
-  "lastUpdated": "2026-12-19T11:44:30.401Z",
+  "lastUpdated": "2026-12-19T16:48:36.517Z",
   "categories": [
     {
       "code": "15C",
@@ -2904,82 +2904,37 @@
       "lieu": "Claude Robert",
       "score": null,
       "statut": "a_venir",
-      "weekStart": "2026-12-28"
+      "weekStart": "2027-01-04"
     },
     {
-      "matchId": "SFDR021",
-      "categoryCode": "SFD",
-      "categoryLabel": "Seniors Féminines Départementales",
+      "matchId": "ACCA010",
+      "categoryCode": "ACC",
+      "categoryLabel": "Seniors Masculins Départementaux -Access'",
       "niveau": "DEP",
-      "date": "2027-02-11",
-      "dateAffichee": "11/02",
-      "heure": "21:00",
-      "domicile": "Neuville",
+      "date": "2027-01-10",
+      "dateAffichee": "10/01",
+      "heure": "10:00",
+      "domicile": "ECO M21",
       "exterieur": "CJF Fleury",
-      "lieu": "Pierre Perche",
+      "lieu": "Claude Robert",
       "score": null,
       "statut": "a_venir",
-      "weekStart": "2027-02-08"
+      "weekStart": "2027-01-04"
     },
     {
-      "matchId": "RFSA017",
-      "categoryCode": "RFS",
-      "categoryLabel": "REGIONALE FEMININE SENIOR",
-      "niveau": "REG",
-      "date": "2027-02-13",
-      "dateAffichee": "13/02",
-      "heure": "18:00",
-      "domicile": "CERCLE JULES FERRY FLEURY",
-      "exterieur": "NEUVILLE SPORTS",
-      "lieu": "GYMNASE GUY MOCQUET",
-      "score": null,
-      "statut": "a_venir",
-      "weekStart": "2027-02-08"
-    },
-    {
-      "matchId": "R1MR035",
-      "categoryCode": "R1M",
-      "categoryLabel": "REGIONALE 1 MASCULIN SENIOR",
-      "niveau": "REG",
-      "date": "2027-02-13",
-      "dateAffichee": "13/02",
-      "heure": "20:30",
-      "domicile": "CERCLE JULES FERRY FLEURY",
-      "exterieur": "JOUE VOLLEY-BALL",
-      "lieu": "GYMNASE GUY MOCQUET",
-      "score": null,
-      "statut": "a_venir",
-      "weekStart": "2027-02-08"
-    },
-    {
-      "matchId": "R2MR035",
-      "categoryCode": "R2M",
-      "categoryLabel": "REGIONALE 2 MASCULIN SENIOR",
-      "niveau": "REG",
-      "date": "2027-02-13",
-      "dateAffichee": "13/02",
-      "heure": "20:30",
-      "domicile": "AS NOGENTAISE DE VOLLEY-BALL",
-      "exterieur": "CERCLE JULES FERRY FLEURY",
-      "lieu": "LEO LAGRANGE NOGENT LE ROTROU",
-      "score": null,
-      "statut": "a_venir",
-      "weekStart": "2027-02-08"
-    },
-    {
-      "matchId": "3MC083",
+      "matchId": "3MC061",
       "categoryCode": "3MC",
       "categoryLabel": "NATIONALE 3 MASCULINE POULE C",
       "niveau": "NAT",
-      "date": "2027-02-14",
-      "dateAffichee": "14/02",
-      "heure": "15:00",
-      "domicile": "CERCLE JULES FERRY FLEURY",
-      "exterieur": "RIOM VOLLEY-BALL",
-      "lieu": "GYMNASE GUY MOCQUET",
-      "score": "VIÉ ARNAUD / BEZY MARY-EMMANUEL",
+      "date": "2027-01-10",
+      "dateAffichee": "10/01",
+      "heure": "16:00",
+      "domicile": "VOLLEY CLUB CHENOVE",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "GYMNASE HERRIOT",
+      "score": "BOURGEOIS GILLES / SCHMIDT KILLIAN",
       "statut": "joue",
-      "weekStart": "2027-02-08"
+      "weekStart": "2027-01-04"
     },
     {
       "matchId": "CLF002",
@@ -2994,82 +2949,97 @@
       "lieu": "GYMNASE GUY MOQUET",
       "score": null,
       "statut": "a_venir",
-      "weekStart": "2027-02-08"
+      "weekStart": "2027-02-15"
     },
     {
-      "matchId": "R1MR048",
+      "matchId": "R1MR039",
       "categoryCode": "R1M",
       "categoryLabel": "REGIONALE 1 MASCULIN SENIOR",
       "niveau": "REG",
-      "date": "2027-03-27",
-      "dateAffichee": "27/03",
+      "date": "2027-02-20",
+      "dateAffichee": "20/02",
       "heure": "20:30",
-      "domicile": "US CHAMBRAY-SAINT CYR VOLLEY-BALL",
+      "domicile": "ALERTE SPORTIVE MONTLOUIS",
       "exterieur": "CERCLE JULES FERRY FLEURY",
-      "lieu": "DANGUILLAUME",
+      "lieu": "LÉO LAGRANGE (MONTLOUIS)",
       "score": null,
       "statut": "a_venir",
-      "weekStart": "2027-03-22"
+      "weekStart": "2027-02-15"
     },
     {
-      "matchId": "R2MR048",
+      "matchId": "R2MR039",
       "categoryCode": "R2M",
       "categoryLabel": "REGIONALE 2 MASCULIN SENIOR",
       "niveau": "REG",
-      "date": "2027-03-27",
-      "dateAffichee": "27/03",
+      "date": "2027-02-20",
+      "dateAffichee": "20/02",
       "heure": "20:30",
       "domicile": "CERCLE JULES FERRY FLEURY",
-      "exterieur": "C'CHARTRES VOLLEY",
+      "exterieur": "MONTS VOLLEY-BALL",
       "lieu": "GYMNASE GUY MOCQUET",
       "score": null,
       "statut": "a_venir",
-      "weekStart": "2027-03-22"
+      "weekStart": "2027-02-15"
     },
     {
-      "matchId": "SFDR027",
-      "categoryCode": "SFD",
-      "categoryLabel": "Seniors Féminines Départementales",
-      "niveau": "DEP",
-      "date": "2027-03-28",
-      "dateAffichee": "28/03",
-      "heure": "14:00",
-      "domicile": "CJF Fleury",
-      "exterieur": "ECO",
-      "lieu": "Guy Moquet",
-      "score": null,
-      "statut": "a_venir",
-      "weekStart": "2027-03-22"
-    },
-    {
-      "matchId": "3MC113",
+      "matchId": "3MC087",
       "categoryCode": "3MC",
       "categoryLabel": "NATIONALE 3 MASCULINE POULE C",
       "niveau": "NAT",
-      "date": "2027-03-28",
-      "dateAffichee": "28/03",
-      "heure": "15:00",
-      "domicile": "U.S.ORLEANS VOLLEY-BALL",
+      "date": "2027-02-21",
+      "dateAffichee": "21/02",
+      "heure": "14:00",
+      "domicile": "ANTONY VOLLEY",
       "exterieur": "CERCLE JULES FERRY FLEURY",
-      "lieu": "GYMNASE BARTHÉLÉMY 1",
-      "score": "CENTRE-VAL DE LOIRE / CENTRE-VAL DE LOIRE",
+      "lieu": "GYMNASE LA FONTAINE",
+      "score": "VANDENBOSSCHE ENGUERRAN / TRANCHANT SEBASTIEN",
       "statut": "joue",
-      "weekStart": "2027-03-22"
+      "weekStart": "2027-02-15"
     },
     {
-      "matchId": "ACCR022",
-      "categoryCode": "ACC",
-      "categoryLabel": "Seniors Masculins Départementaux -Access'",
-      "niveau": "DEP",
-      "date": "2027-03-28",
-      "dateAffichee": "28/03",
-      "heure": "15:00",
-      "domicile": "USM Montargis",
-      "exterieur": "CJF Fleury",
-      "lieu": "Château (Montargis)",
+      "matchId": "18GR028",
+      "categoryCode": "18G",
+      "categoryLabel": "MOINS DE 18 MASCULIN REGION",
+      "niveau": "REG",
+      "date": "2027-04-03",
+      "dateAffichee": "03/04",
+      "heure": "18:00",
+      "domicile": "REVEIL SPORTIF DE SAINT-CYR",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "GYMNASE STANICHIT",
       "score": null,
       "statut": "a_venir",
-      "weekStart": "2027-03-22"
+      "weekStart": "2027-03-29"
+    },
+    {
+      "matchId": "R2MR056",
+      "categoryCode": "R2M",
+      "categoryLabel": "REGIONALE 2 MASCULIN SENIOR",
+      "niveau": "REG",
+      "date": "2027-04-03",
+      "dateAffichee": "03/04",
+      "heure": "20:30",
+      "domicile": "U.S.ORLEANS VOLLEY-BALL",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "GYMNASE BARTHELEMY",
+      "score": null,
+      "statut": "a_venir",
+      "weekStart": "2027-03-29"
+    },
+    {
+      "matchId": "3MC116",
+      "categoryCode": "3MC",
+      "categoryLabel": "NATIONALE 3 MASCULINE POULE C",
+      "niveau": "NAT",
+      "date": "2027-04-04",
+      "dateAffichee": "04/04",
+      "heure": "15:00",
+      "domicile": "CERCLE JULES FERRY FLEURY",
+      "exterieur": "ENTENTE V.B.C. RILLIEUX",
+      "lieu": "GYMNASE GUY MOCQUET",
+      "score": "CENTRE-VAL DE LOIRE / CENTRE-VAL DE LOIRE",
+      "statut": "joue",
+      "weekStart": "2027-03-29"
     }
   ],
   "weeks": [
@@ -3195,15 +3165,15 @@
     {
       "weekStart": "2026-12-28",
       "dateJour": 1797980400,
-      "matchCount": 1,
-      "status": "ok"
+      "matchCount": 0,
+      "status": "error",
+      "error": "HTTP 429 for date_jour=1797980400"
     },
     {
       "weekStart": "2027-01-04",
       "dateJour": 1798585200,
-      "matchCount": 0,
-      "status": "error",
-      "error": "HTTP 429 for date_jour=1798585200"
+      "matchCount": 3,
+      "status": "ok"
     },
     {
       "weekStart": "2027-01-11",
@@ -3236,15 +3206,15 @@
     {
       "weekStart": "2027-02-08",
       "dateJour": 1801609200,
-      "matchCount": 6,
-      "status": "ok"
+      "matchCount": 0,
+      "status": "error",
+      "error": "HTTP 429 for date_jour=1801609200"
     },
     {
       "weekStart": "2027-02-15",
       "dateJour": 1802214000,
-      "matchCount": 0,
-      "status": "error",
-      "error": "HTTP 429 for date_jour=1802214000"
+      "matchCount": 4,
+      "status": "ok"
     },
     {
       "weekStart": "2027-02-22",
@@ -3277,15 +3247,15 @@
     {
       "weekStart": "2027-03-22",
       "dateJour": 1805238000,
-      "matchCount": 5,
-      "status": "ok"
+      "matchCount": 0,
+      "status": "error",
+      "error": "HTTP 429 for date_jour=1805238000"
     },
     {
       "weekStart": "2027-03-29",
       "dateJour": 1805842800,
-      "matchCount": 0,
-      "status": "error",
-      "error": "HTTP 429 for date_jour=1805842800"
+      "matchCount": 3,
+      "status": "ok"
     },
     {
       "weekStart": "2027-04-05",
@@ -3319,7 +3289,8 @@
       "weekStart": "2027-05-03",
       "dateJour": 1808863200,
       "matchCount": 0,
-      "status": "ok"
+      "status": "error",
+      "error": "HTTP 429 for date_jour=1808863200"
     },
     {
       "weekStart": "2027-05-10",
@@ -3332,8 +3303,7 @@
       "weekStart": "2027-05-17",
       "dateJour": 1810072800,
       "matchCount": 0,
-      "status": "error",
-      "error": "HTTP 429 for date_jour=1810072800"
+      "status": "ok"
     },
     {
       "weekStart": "2027-05-24",
@@ -3360,7 +3330,8 @@
       "weekStart": "2027-06-14",
       "dateJour": 1812492000,
       "matchCount": 0,
-      "status": "ok"
+      "status": "error",
+      "error": "HTTP 429 for date_jour=1812492000"
     },
     {
       "weekStart": "2027-06-21",
@@ -3373,8 +3344,7 @@
       "weekStart": "2027-06-28",
       "dateJour": 1813701600,
       "matchCount": 0,
-      "status": "error",
-      "error": "HTTP 429 for date_jour=1813701600"
+      "status": "ok"
     }
   ]
 }
