@@ -4,7 +4,7 @@
     "nom": "CERCLE JULES FERRY FLEURY"
   },
   "saison": "2026/2027",
-  "lastUpdated": "2026-12-19T04:38:44.276Z",
+  "lastUpdated": "2026-12-19T11:44:30.401Z",
   "categories": [
     {
       "code": "15C",
@@ -57,6 +57,10 @@
     {
       "code": "CLD",
       "label": "Competlib' débutant -Poule A"
+    },
+    {
+      "code": "CLF",
+      "label": "Coupe du Loiret Féminine -Principale"
     },
     {
       "code": "CMU",
@@ -2900,67 +2904,172 @@
       "lieu": "Claude Robert",
       "score": null,
       "statut": "a_venir",
-      "weekStart": "2027-01-04"
+      "weekStart": "2026-12-28"
     },
     {
-      "matchId": "ACCA010",
+      "matchId": "SFDR021",
+      "categoryCode": "SFD",
+      "categoryLabel": "Seniors Féminines Départementales",
+      "niveau": "DEP",
+      "date": "2027-02-11",
+      "dateAffichee": "11/02",
+      "heure": "21:00",
+      "domicile": "Neuville",
+      "exterieur": "CJF Fleury",
+      "lieu": "Pierre Perche",
+      "score": null,
+      "statut": "a_venir",
+      "weekStart": "2027-02-08"
+    },
+    {
+      "matchId": "RFSA017",
+      "categoryCode": "RFS",
+      "categoryLabel": "REGIONALE FEMININE SENIOR",
+      "niveau": "REG",
+      "date": "2027-02-13",
+      "dateAffichee": "13/02",
+      "heure": "18:00",
+      "domicile": "CERCLE JULES FERRY FLEURY",
+      "exterieur": "NEUVILLE SPORTS",
+      "lieu": "GYMNASE GUY MOCQUET",
+      "score": null,
+      "statut": "a_venir",
+      "weekStart": "2027-02-08"
+    },
+    {
+      "matchId": "R1MR035",
+      "categoryCode": "R1M",
+      "categoryLabel": "REGIONALE 1 MASCULIN SENIOR",
+      "niveau": "REG",
+      "date": "2027-02-13",
+      "dateAffichee": "13/02",
+      "heure": "20:30",
+      "domicile": "CERCLE JULES FERRY FLEURY",
+      "exterieur": "JOUE VOLLEY-BALL",
+      "lieu": "GYMNASE GUY MOCQUET",
+      "score": null,
+      "statut": "a_venir",
+      "weekStart": "2027-02-08"
+    },
+    {
+      "matchId": "R2MR035",
+      "categoryCode": "R2M",
+      "categoryLabel": "REGIONALE 2 MASCULIN SENIOR",
+      "niveau": "REG",
+      "date": "2027-02-13",
+      "dateAffichee": "13/02",
+      "heure": "20:30",
+      "domicile": "AS NOGENTAISE DE VOLLEY-BALL",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "LEO LAGRANGE NOGENT LE ROTROU",
+      "score": null,
+      "statut": "a_venir",
+      "weekStart": "2027-02-08"
+    },
+    {
+      "matchId": "3MC083",
+      "categoryCode": "3MC",
+      "categoryLabel": "NATIONALE 3 MASCULINE POULE C",
+      "niveau": "NAT",
+      "date": "2027-02-14",
+      "dateAffichee": "14/02",
+      "heure": "15:00",
+      "domicile": "CERCLE JULES FERRY FLEURY",
+      "exterieur": "RIOM VOLLEY-BALL",
+      "lieu": "GYMNASE GUY MOCQUET",
+      "score": "VIÉ ARNAUD / BEZY MARY-EMMANUEL",
+      "statut": "joue",
+      "weekStart": "2027-02-08"
+    },
+    {
+      "matchId": "CLF002",
+      "categoryCode": "CLF",
+      "categoryLabel": "Coupe du Loiret Féminine -Principale",
+      "niveau": "DEP",
+      "date": "2027-02-15",
+      "dateAffichee": "15/02",
+      "heure": "21:00",
+      "domicile": "CJF",
+      "exterieur": "USO 1",
+      "lieu": "GYMNASE GUY MOQUET",
+      "score": null,
+      "statut": "a_venir",
+      "weekStart": "2027-02-08"
+    },
+    {
+      "matchId": "R1MR048",
+      "categoryCode": "R1M",
+      "categoryLabel": "REGIONALE 1 MASCULIN SENIOR",
+      "niveau": "REG",
+      "date": "2027-03-27",
+      "dateAffichee": "27/03",
+      "heure": "20:30",
+      "domicile": "US CHAMBRAY-SAINT CYR VOLLEY-BALL",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "DANGUILLAUME",
+      "score": null,
+      "statut": "a_venir",
+      "weekStart": "2027-03-22"
+    },
+    {
+      "matchId": "R2MR048",
+      "categoryCode": "R2M",
+      "categoryLabel": "REGIONALE 2 MASCULIN SENIOR",
+      "niveau": "REG",
+      "date": "2027-03-27",
+      "dateAffichee": "27/03",
+      "heure": "20:30",
+      "domicile": "CERCLE JULES FERRY FLEURY",
+      "exterieur": "C'CHARTRES VOLLEY",
+      "lieu": "GYMNASE GUY MOCQUET",
+      "score": null,
+      "statut": "a_venir",
+      "weekStart": "2027-03-22"
+    },
+    {
+      "matchId": "SFDR027",
+      "categoryCode": "SFD",
+      "categoryLabel": "Seniors Féminines Départementales",
+      "niveau": "DEP",
+      "date": "2027-03-28",
+      "dateAffichee": "28/03",
+      "heure": "14:00",
+      "domicile": "CJF Fleury",
+      "exterieur": "ECO",
+      "lieu": "Guy Moquet",
+      "score": null,
+      "statut": "a_venir",
+      "weekStart": "2027-03-22"
+    },
+    {
+      "matchId": "3MC113",
+      "categoryCode": "3MC",
+      "categoryLabel": "NATIONALE 3 MASCULINE POULE C",
+      "niveau": "NAT",
+      "date": "2027-03-28",
+      "dateAffichee": "28/03",
+      "heure": "15:00",
+      "domicile": "U.S.ORLEANS VOLLEY-BALL",
+      "exterieur": "CERCLE JULES FERRY FLEURY",
+      "lieu": "GYMNASE BARTHÉLÉMY 1",
+      "score": "CENTRE-VAL DE LOIRE / CENTRE-VAL DE LOIRE",
+      "statut": "joue",
+      "weekStart": "2027-03-22"
+    },
+    {
+      "matchId": "ACCR022",
       "categoryCode": "ACC",
       "categoryLabel": "Seniors Masculins Départementaux -Access'",
       "niveau": "DEP",
-      "date": "2027-01-10",
-      "dateAffichee": "10/01",
-      "heure": "10:00",
-      "domicile": "ECO M21",
+      "date": "2027-03-28",
+      "dateAffichee": "28/03",
+      "heure": "15:00",
+      "domicile": "USM Montargis",
       "exterieur": "CJF Fleury",
-      "lieu": "Claude Robert",
+      "lieu": "Château (Montargis)",
       "score": null,
       "statut": "a_venir",
-      "weekStart": "2027-01-04"
-    },
-    {
-      "matchId": "3MC061",
-      "categoryCode": "3MC",
-      "categoryLabel": "NATIONALE 3 MASCULINE POULE C",
-      "niveau": "NAT",
-      "date": "2027-01-10",
-      "dateAffichee": "10/01",
-      "heure": "16:00",
-      "domicile": "VOLLEY CLUB CHENOVE",
-      "exterieur": "CERCLE JULES FERRY FLEURY",
-      "lieu": "GYMNASE HERRIOT",
-      "score": "BOURGEOIS GILLES / SCHMIDT KILLIAN",
-      "statut": "joue",
-      "weekStart": "2027-01-04"
-    },
-    {
-      "matchId": "3MC100",
-      "categoryCode": "3MC",
-      "categoryLabel": "NATIONALE 3 MASCULINE POULE C",
-      "niveau": "NAT",
-      "date": "2027-03-07",
-      "dateAffichee": "07/03",
-      "heure": "14:00",
-      "domicile": "UNION SPORTIVE DE VILLEJUIF",
-      "exterieur": "CERCLE JULES FERRY FLEURY",
-      "lieu": "GYMNASE DANIEL FÉRY",
-      "score": "JAKIMOV VERIKA / ZIANE NOUR-EDDINE",
-      "statut": "joue",
-      "weekStart": "2027-03-01"
-    },
-    {
-      "matchId": "3MC127",
-      "categoryCode": "3MC",
-      "categoryLabel": "NATIONALE 3 MASCULINE POULE C",
-      "niveau": "NAT",
-      "date": "2027-04-25",
-      "dateAffichee": "25/04",
-      "heure": "15:00",
-      "domicile": "CERCLE JULES FERRY FLEURY",
-      "exterieur": "VOLLEY CLUB CHENOVE",
-      "lieu": "GYMNASE GUY MOCQUET",
-      "score": "CENTRE-VAL DE LOIRE / CENTRE-VAL DE LOIRE",
-      "statut": "joue",
-      "weekStart": "2027-04-19"
+      "weekStart": "2027-03-22"
     }
   ],
   "weeks": [
@@ -3086,15 +3195,15 @@
     {
       "weekStart": "2026-12-28",
       "dateJour": 1797980400,
-      "matchCount": 0,
-      "status": "error",
-      "error": "HTTP 429 for date_jour=1797980400"
+      "matchCount": 1,
+      "status": "ok"
     },
     {
       "weekStart": "2027-01-04",
       "dateJour": 1798585200,
-      "matchCount": 3,
-      "status": "ok"
+      "matchCount": 0,
+      "status": "error",
+      "error": "HTTP 429 for date_jour=1798585200"
     },
     {
       "weekStart": "2027-01-11",
@@ -3127,9 +3236,8 @@
     {
       "weekStart": "2027-02-08",
       "dateJour": 1801609200,
-      "matchCount": 0,
-      "status": "error",
-      "error": "HTTP 429 for date_jour=1801609200"
+      "matchCount": 6,
+      "status": "ok"
     },
     {
       "weekStart": "2027-02-15",
@@ -3148,8 +3256,9 @@
     {
       "weekStart": "2027-03-01",
       "dateJour": 1803423600,
-      "matchCount": 1,
-      "status": "ok"
+      "matchCount": 0,
+      "status": "error",
+      "error": "HTTP 429 for date_jour=1803423600"
     },
     {
       "weekStart": "2027-03-08",
@@ -3168,9 +3277,8 @@
     {
       "weekStart": "2027-03-22",
       "dateJour": 1805238000,
-      "matchCount": 0,
-      "status": "error",
-      "error": "HTTP 429 for date_jour=1805238000"
+      "matchCount": 5,
+      "status": "ok"
     },
     {
       "weekStart": "2027-03-29",
@@ -3196,8 +3304,9 @@
     {
       "weekStart": "2027-04-19",
       "dateJour": 1807653600,
-      "matchCount": 1,
-      "status": "ok"
+      "matchCount": 0,
+      "status": "error",
+      "error": "HTTP 429 for date_jour=1807653600"
     },
     {
       "weekStart": "2027-04-26",
@@ -3210,8 +3319,7 @@
       "weekStart": "2027-05-03",
       "dateJour": 1808863200,
       "matchCount": 0,
-      "status": "error",
-      "error": "HTTP 429 for date_jour=1808863200"
+      "status": "ok"
     },
     {
       "weekStart": "2027-05-10",
@@ -3245,14 +3353,14 @@
       "weekStart": "2027-06-07",
       "dateJour": 1811887200,
       "matchCount": 0,
-      "status": "ok"
+      "status": "error",
+      "error": "HTTP 429 for date_jour=1811887200"
     },
     {
       "weekStart": "2027-06-14",
       "dateJour": 1812492000,
       "matchCount": 0,
-      "status": "error",
-      "error": "HTTP 429 for date_jour=1812492000"
+      "status": "ok"
     },
     {
       "weekStart": "2027-06-21",
