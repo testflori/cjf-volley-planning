@@ -4,7 +4,7 @@
     "nom": "CERCLE JULES FERRY FLEURY"
   },
   "saison": "2026/2027",
-  "lastUpdated": "2026-12-20T23:14:42.480Z",
+  "lastUpdated": "2026-12-21T04:53:34.792Z",
   "categories": [
     {
       "code": "15C",
@@ -3414,34 +3414,19 @@
       "weekStart": "2027-01-18"
     },
     {
-      "matchId": "3MC100",
-      "categoryCode": "3MC",
-      "categoryLabel": "NATIONALE 3 MASCULINE POULE C",
-      "niveau": "NAT",
-      "date": "2027-03-07",
-      "dateAffichee": "07/03",
+      "matchId": "ACCR019",
+      "categoryCode": "ACC",
+      "categoryLabel": "Seniors Masculins Départementaux -Access'",
+      "niveau": "DEP",
+      "date": "2027-03-14",
+      "dateAffichee": "14/03",
       "heure": "14:00",
-      "domicile": "UNION SPORTIVE DE VILLEJUIF",
-      "exterieur": "CERCLE JULES FERRY FLEURY",
-      "lieu": "GYMNASE DANIEL FÉRY",
-      "score": "JAKIMOV VERIKA / ZIANE NOUR-EDDINE",
-      "statut": "joue",
-      "weekStart": "2027-03-01"
-    },
-    {
-      "matchId": "3MC127",
-      "categoryCode": "3MC",
-      "categoryLabel": "NATIONALE 3 MASCULINE POULE C",
-      "niveau": "NAT",
-      "date": "2027-04-25",
-      "dateAffichee": "25/04",
-      "heure": "15:00",
-      "domicile": "CERCLE JULES FERRY FLEURY",
-      "exterieur": "VOLLEY CLUB CHENOVE",
-      "lieu": "GYMNASE GUY MOCQUET",
-      "score": "CENTRE-VAL DE LOIRE / CENTRE-VAL DE LOIRE",
-      "statut": "joue",
-      "weekStart": "2027-04-19"
+      "domicile": "CJF Fleury",
+      "exterieur": "SMOC M21",
+      "lieu": "Guy Moquet",
+      "score": null,
+      "statut": "a_venir",
+      "weekStart": "2027-03-08"
     }
   ],
   "weeks": [
@@ -3629,15 +3614,15 @@
     {
       "weekStart": "2027-03-01",
       "dateJour": 1803423600,
-      "matchCount": 1,
-      "status": "ok"
+      "matchCount": 0,
+      "status": "error",
+      "error": "HTTP 429 for date_jour=1803423600"
     },
     {
       "weekStart": "2027-03-08",
       "dateJour": 1804028400,
-      "matchCount": 0,
-      "status": "error",
-      "error": "HTTP 429 for date_jour=1804028400"
+      "matchCount": 1,
+      "status": "ok"
     },
     {
       "weekStart": "2027-03-15",
@@ -3677,15 +3662,15 @@
     {
       "weekStart": "2027-04-19",
       "dateJour": 1807653600,
-      "matchCount": 1,
-      "status": "ok"
+      "matchCount": 0,
+      "status": "error",
+      "error": "HTTP 429 for date_jour=1807653600"
     },
     {
       "weekStart": "2027-04-26",
       "dateJour": 1808258400,
       "matchCount": 0,
-      "status": "error",
-      "error": "HTTP 429 for date_jour=1808258400"
+      "status": "ok"
     },
     {
       "weekStart": "2027-05-03",
@@ -3726,14 +3711,14 @@
       "weekStart": "2027-06-07",
       "dateJour": 1811887200,
       "matchCount": 0,
-      "status": "ok"
+      "status": "error",
+      "error": "HTTP 429 for date_jour=1811887200"
     },
     {
       "weekStart": "2027-06-14",
       "dateJour": 1812492000,
       "matchCount": 0,
-      "status": "error",
-      "error": "HTTP 429 for date_jour=1812492000"
+      "status": "ok"
     },
     {
       "weekStart": "2027-06-21",
